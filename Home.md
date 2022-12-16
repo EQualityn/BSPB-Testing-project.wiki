@@ -21,7 +21,7 @@ Detailed decomposition of the list of functions and components is presented in t
 * Functional
 * GUI (Security in genuine bank website)
 * Compatibility
-## Test Case Examples: [Test Case Examples](https://github.com/EQualityn/BSPB-Testing-project/wiki/Test-Case-Examples).
+## Test Case Examples: [Test case Examples](https://github.com/EQualityn/BSPB-Testing-project/wiki/Test-case-Examples).
 ## Test Checklist: [Checklist](https://github.com/EQualityn/BSPB-Testing-project/wiki/Checklist).
 ## Bugs Examples: [Bugs in Jira](https://github.com/EQualityn/BSPB-Testing-project/wiki/Bugs-in-Jira).
 ## Executed test plan: [Test plan](https://github.com/EQualityn/BSPB-Testing-project/wiki/Test-plan).
