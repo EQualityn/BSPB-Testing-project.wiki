@@ -1,3 +1,6 @@
+## Environment:
+All tests were made in [TestGear](https://test-gear.io/)
+![image](https://user-images.githubusercontent.com/73441680/208098331-578e0b3f-2c51-4cb1-af35-03acac11ef4f.png)
 
 ## List of test cases in TestGear
 ![image](https://user-images.githubusercontent.com/73441680/208096744-f1cc371a-3cb2-497b-9e44-0760d8820f9b.png)
