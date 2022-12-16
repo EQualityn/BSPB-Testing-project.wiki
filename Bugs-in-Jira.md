@@ -1,3 +1,5 @@
+Environment
+Bug reports were made in [Jira](https://www.atlassian.com/software/jira?&aceid=&adposition=&adgroup=140479881486&campaign=18442480203&creative=639487383319&device=c&keyword=jira&matchtype=e&network=g&placement=&ds_kids=p73335832032&ds_e=GOOGLE&ds_eid=700000001558501&ds_e1=GOOGLE&gclid=CjwKCAiAy_CcBhBeEiwAcoMRHNoQ6Ei55uGp6wLOCi3sGxfwgFUs6Xpz_FBCol7G4mDX3x35OkPNYBoC6u0QAvD_BwE&gclsrc=aw.ds) 
 ## Bug #1
 ![image](https://user-images.githubusercontent.com/73441680/208100610-f9b1fa58-5e19-4297-a9c9-64e5cfa62c37.png)
 
