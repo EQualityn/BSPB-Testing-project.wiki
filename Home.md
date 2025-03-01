@@ -5,7 +5,7 @@ Welcome to the BSPB-Testing-project wiki!
 ***
 
 ## Software under testing (SUT):
-Detailed decomposition of the list of functions and components is presented in the mind map: [Mind Map](https://github.com/EQualityn/BSPB-Testing-project/wiki/Mind-Map-idemo.bspb.ru)
+Detailed decomposition of the list of functions and components is presented in the mind map: [Mind Map](https://github.com/EQualityn/BSPB-Testing-project/wiki/Mind-Map)
 ## List of main functions and components that are involved in the work:
 * Authorization
 * Account and bank settings
